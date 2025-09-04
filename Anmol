@@ -1,0 +1,7 @@
+echo "# Free-sensitivity" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/anmolpreetsingh123456879-cpu/Free-sensitivity.git
+git push -u origin main
